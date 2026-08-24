@@ -23,7 +23,7 @@ Astro の i18n ルーティング（`prefixDefaultLocale: false`）を前提に 
 npm i -D github:rd-bk/astro-i18n-dict
 ```
 
-Node 22.12 以上。ランタイム依存なし。
+Node 22.12 以上、TypeScript 5.4 以上 (`NoInfer` を使う)。ランタイム依存なし。
 
 **npm 12 以降は git 依存が既定で禁止**（`allow-git=none`）なので、
 そのままだと `EALLOWGIT` で撥ねられる。プロジェクトの `.npmrc` に次を置く。

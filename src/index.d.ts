@@ -74,7 +74,12 @@ export interface AlternateLink {
 
 export interface CreateI18nConfig<TLocale extends string, TDict extends object> {
   locales: Record<TLocale, LocaleInput>;
-  defaultLocale: TLocale;
+  /**
+   * NoInfer で推論の起点から外す。ここを推論に使わせると 'ja' 1 つだけが
+   * 候補になり、TLocale がロケール全体ではなく 'ja' に潰れる。
+   * (TypeScript 5.4 以降が要る)
+   */
+  defaultLocale: NoInfer<TLocale>;
   dictionaries: Record<TLocale, TDict>;
   /** 引けなかったキーの扱い。既定 'warn' (既定ロケールで代替しつつ警告) */
   onMissing?: MissingBehavior;
