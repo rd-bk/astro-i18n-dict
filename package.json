@@ -1,0 +1,49 @@
+{
+  "name": "astro-i18n-dict",
+  "version": "0.1.0",
+  "description": "基準ロケールの JSON を単一ソースにした型付き多言語辞書。キーのタイポをコンパイル時に落とし、ロケール間のズレを CLI で検査する",
+  "type": "module",
+  "license": "MIT",
+  "author": "Haruhisa Nakatani (R\\D)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rd-bk/astro-i18n-dict.git"
+  },
+  "keywords": [
+    "astro",
+    "i18n",
+    "l10n",
+    "locale",
+    "translation",
+    "type-safe",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./check": "./src/check.js",
+    "./package.json": "./package.json"
+  },
+  "types": "./src/index.d.ts",
+  "bin": {
+    "astro-i18n-dict": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "peerDependencies": {
+    "astro": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "astro": {
+      "optional": true
+    }
+  }
+}
